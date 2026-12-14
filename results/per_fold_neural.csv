@@ -1,0 +1,16 @@
+setting,fold,F1,AUC
+random_window,0,0.622,0.635
+random_window,1,0.622,0.736
+random_window,2,0.686,0.702
+random_window,3,0.693,0.715
+random_window,4,0.677,0.725
+fixed_window,0,0.667,0.700
+fixed_window,1,0.694,0.744
+fixed_window,2,0.676,0.720
+fixed_window,3,0.649,0.588
+fixed_window,4,0.606,0.608
+no_time,0,0.721,0.769
+no_time,1,0.789,0.812
+no_time,2,0.793,0.899
+no_time,3,0.653,0.741
+no_time,4,0.738,0.829
