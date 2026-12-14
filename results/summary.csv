@@ -1,0 +1,12 @@
+experiment,setting,F1,AUC,note
+E1,random_window (baseline),0.660,0.703,mean of 5 folds; pooled TN/FP/FN/TP 60/90/32/118
+E1,fixed_window (last 16),0.658,0.672,mean of 5 folds; pooled TN/FP/FN/TP 60/90/32/118
+E1,bootstrap fixed-random,+0.000 [-0.053; +0.052],-0.022 [-0.084; +0.040],2000 paired resamples
+E2,no_time (zero position embedding),0.739,0.810,pooled TN/FP/FN/TP 109/41/37/113
+E2,bootstrap no_time-random,+0.084 [+0.018; +0.151],+0.105 [+0.035; +0.175],2000 paired resamples
+E3,TF-IDF full,0.922,0.978,5 folds all users; ablation (one fold set): full 0.868/0.944
+E3,TF-IDF no_diag,0.815,0.892,
+E3,TF-IDF no_diag_period,0.759,0.839,
+E4,timing-only A1 (LR / RF AUC),,0.613 / 0.604,gaps inside 16-tweet window
+E4,timing-only A2 (LR / RF AUC),,0.852 / 0.896,
+E4,timing-only A3 (LR / RF AUC),,0.850 / 0.898,RF F1 0.807; top feature hour 08 UTC
