@@ -1,0 +1,4 @@
+setting,F1_mean,F1_sd,AUC_mean,AUC_sd
+fixed_window,0.635,0.02,0.67,0.007
+no_time,0.757,0.016,0.827,0.015
+random_window,0.644,0.038,0.682,0.018
